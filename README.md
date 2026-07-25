@@ -12,30 +12,6 @@
   <img src="https://img.shields.io/badge/Durum-Tamamland%C4%B1-success?style=flat-square">
 </p>
 
-## Kullanılan Teknolojiler
-
-- Python
-- TensorFlow
-- Keras
-- NumPy
-- Matplotlib
-- Seaborn
-- Pillow
-- scikit-learn
-
-## Gereksinimler
-
-Temel Python kütüphaneleri:
-
-```text
-tensorflow
-numpy
-matplotlib
-seaborn
-pillow
-scikit-learn
-```
-
 # Mikroskobik Kan Görüntülerinde Kan Hücrelerinin Sınıflandırılması
 
 Bu projede, mikroskobik periferik kan görüntülerindeki dört farklı beyaz kan hücresi türünün derin öğrenme tabanlı transfer öğrenme modelleriyle otomatik olarak sınıflandırılması amaçlanmıştır.
@@ -60,6 +36,30 @@ Bu çalışmanın temel amacı, aşağıdaki beyaz kan hücresi sınıflarını 
 - **LYMPHOCYTE**
 - **MONOCYTE**
 - **NEUTROPHIL**
+
+## Kullanılan Teknolojiler
+
+- Python
+- TensorFlow
+- Keras
+- NumPy
+- Matplotlib
+- Seaborn
+- Pillow
+- scikit-learn
+
+## Gereksinimler
+
+Temel Python kütüphaneleri:
+
+```text
+tensorflow
+numpy
+matplotlib
+seaborn
+pillow
+scikit-learn
+```
 
 ## Veri Seti
 
@@ -101,18 +101,8 @@ Bu çalışmada **transfer öğrenme** yaklaşımı kullanılmıştır. ImageNet
 | Epoch sayısı | 25 |
 | Doğrulama oranı | %20 |
 | Optimizasyon | Adam |
-| Öğrenme oranı | 0.0001 |
-| Kayıp fonksiyonu | Sparse Categorical Crossentropy |
 | Çıkış aktivasyonu | Softmax |
 | Başlangıç ağırlıkları | ImageNet |
-
-### Veri Artırma
-
-Eğitim sırasında aşağıdaki veri artırma yöntemleri uygulanmıştır:
-
-- Yatay çevirme
-- Rastgele döndürme
-- Rastgele yakınlaştırma
 
 ---
 
@@ -161,7 +151,7 @@ Monocyte sınıfında precision yüksek olmasına rağmen recall daha düşük k
 ### Veri Setinden Örnek Görüntüler
 
 <p align="center">
-  <img src="sonuclar/sample_images.png"
+  <img src="sonuclar/ornek_goruntuler.png"
        alt="Dört kan hücresi sınıfından örnek görüntüler"
        width="750">
 </p>
@@ -169,7 +159,7 @@ Monocyte sınıfında precision yüksek olmasına rağmen recall daha düşük k
 ### EfficientNetB0 Eğitim Doğruluğu
 
 <p align="center">
-  <img src="sonuclar/efficientnetb0_accuracy.png"
+  <img src="sonuclar/efficientnetb0_accuracy_grafigi.png"
        alt="EfficientNetB0 eğitim ve doğrulama doğruluğu"
        width="750">
 </p>
@@ -177,7 +167,7 @@ Monocyte sınıfında precision yüksek olmasına rağmen recall daha düşük k
 ### EfficientNetB0 Eğitim Kaybı
 
 <p align="center">
-  <img src="sonuclar/efficientnetb0_loss.png"
+  <img src="sonuclar/efficientnetb0_loss_grafigi.png"
        alt="EfficientNetB0 eğitim ve doğrulama kaybı"
        width="750">
 </p>
