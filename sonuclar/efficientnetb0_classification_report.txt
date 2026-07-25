@@ -1,0 +1,20 @@
+EFFICIENTNETB0 TEST SONUÇLARI
+=============================
+
+Test doğruluğu: 0.659
+Test kaybı: 0.8568
+Test doğruluğu (%): 65.9
+
+CLASSIFICATION REPORT
+=====================
+
+              precision    recall  f1-score   support
+
+  EOSINOPHIL       0.44      0.62      0.52       623
+  LYMPHOCYTE       0.75      0.91      0.82       620
+    MONOCYTE       0.83      0.56      0.67       620
+  NEUTROPHIL       0.77      0.54      0.64       624
+
+    accuracy                           0.66      2487
+   macro avg       0.70      0.66      0.66      2487
+weighted avg       0.70      0.66      0.66      2487

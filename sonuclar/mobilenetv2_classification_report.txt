@@ -1,0 +1,21 @@
+MOBILENETV2 TEST SONUÇLARI
+==========================
+
+Test doğruluğu: 0.5283
+Test kaybı: 1.3984
+Test doğruluğu (%): 52.83
+Eğitim süresi (dk): 79.74
+
+CLASSIFICATION REPORT
+=====================
+
+              precision    recall  f1-score   support
+
+  EOSINOPHIL       0.40      0.71      0.51       623
+  LYMPHOCYTE       0.83      0.50      0.62       620
+    MONOCYTE       0.77      0.29      0.42       620
+  NEUTROPHIL       0.49      0.61      0.54       624
+
+    accuracy                           0.53      2487
+   macro avg       0.62      0.53      0.53      2487
+weighted avg       0.62      0.53      0.53      2487
